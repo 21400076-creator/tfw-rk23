@@ -1,5 +1,6 @@
 basic.forever(function () {
-    if (true) {
+    if (false) {
+        stem.turnON()
         music.startMelody(music.builtInMelody(Melodies.Ringtone), MelodyOptions.Forever)
     } else if (false) {
     	
